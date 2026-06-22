@@ -1,2 +1,2 @@
-# 42k
-Mi planeador de Correr
+Manual técnico de calistenia
+11 objetivos
